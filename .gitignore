@@ -30,6 +30,10 @@ pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# local demo state, private media and worker outputs
+/.data/
 
 # vercel
 .vercel
